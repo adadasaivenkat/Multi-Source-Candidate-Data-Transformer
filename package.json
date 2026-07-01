@@ -1,0 +1,31 @@
+{
+  "name": "candidate-data-transformer",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/pipeline.test.js",
+    "cli": "node cli.js",
+    "cli:default": "node cli.js --csv samples/candidates.csv --output output/default_output.json",
+    "cli:custom": "node cli.js --csv samples/candidates.csv --config src/config/custom.json --output output/custom_output.json"
+  },
+  "keywords": [
+    "data-transformer",
+    "candidate",
+    "pipeline",
+    "normalization"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Multi-source Candidate Data Transformer - ingests CSV and resume data, normalizes, merges, and produces configurable JSON output.",
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "csv-parser": "^3.2.1",
+    "express": "^5.2.1",
+    "libphonenumber-js": "^1.13.7",
+    "multer": "^2.2.0",
+    "pdf-parse": "^2.4.5",
+    "pdfjs-dist": "^6.1.200",
+    "uuid": "^14.0.1"
+  }
+}

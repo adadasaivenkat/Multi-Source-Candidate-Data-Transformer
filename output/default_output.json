@@ -1,0 +1,513 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "18524cc8-08ca-4a00-ad58-9d56ef0ddb97",
+      "full_name": "Sai Venkat Adada",
+      "emails": [
+        "adadasaivenkat0109@gmail.com"
+      ],
+      "phones": [
+        "+916300575648"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "headline": "AI/ML Intern",
+      "years_experience": null,
+      "skills": [],
+      "experience": [
+        {
+          "company": "X-Wing Aerospace and Defence",
+          "title": "AI/ML Intern",
+          "program": null,
+          "start": null,
+          "end": null,
+          "summary": null
+        }
+      ],
+      "education": [],
+      "projects": [],
+      "links": {
+        "linkedin": null,
+        "github": null,
+        "portfolio": null,
+        "other": []
+      },
+      "overall_confidence": 0.5,
+      "provenance": [
+        {
+          "field": "full_name",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "emails",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "phones",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "headline",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "experience",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        }
+      ]
+    },
+    {
+      "candidate_id": "d52b2fc3-d017-4dec-bba5-9199ef840bf8",
+      "full_name": "Priya Sharma",
+      "emails": [
+        "priya@gmail.com"
+      ],
+      "phones": [
+        "+919876543211"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "headline": "SDE I",
+      "years_experience": null,
+      "skills": [],
+      "experience": [
+        {
+          "company": "Amazon",
+          "title": "SDE I",
+          "program": null,
+          "start": null,
+          "end": null,
+          "summary": null
+        }
+      ],
+      "education": [],
+      "projects": [],
+      "links": {
+        "linkedin": null,
+        "github": null,
+        "portfolio": null,
+        "other": []
+      },
+      "overall_confidence": 0.5,
+      "provenance": [
+        {
+          "field": "full_name",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "emails",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "phones",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "headline",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "experience",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        }
+      ]
+    },
+    {
+      "candidate_id": "b2a45faa-4461-4e8b-b0ae-07b6b23ff9ef",
+      "full_name": "Akash Verma",
+      "emails": [
+        "akash@gmail.com"
+      ],
+      "phones": [
+        "+919988112233"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "headline": "Software Engineer",
+      "years_experience": null,
+      "skills": [],
+      "experience": [
+        {
+          "company": "Google",
+          "title": "Software Engineer",
+          "program": null,
+          "start": null,
+          "end": null,
+          "summary": null
+        }
+      ],
+      "education": [],
+      "projects": [],
+      "links": {
+        "linkedin": null,
+        "github": null,
+        "portfolio": null,
+        "other": []
+      },
+      "overall_confidence": 0.5,
+      "provenance": [
+        {
+          "field": "full_name",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "emails",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "phones",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "headline",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "experience",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        }
+      ]
+    }
+  ],
+  "canonical": [
+    {
+      "candidate_id": "18524cc8-08ca-4a00-ad58-9d56ef0ddb97",
+      "full_name": "Sai Venkat Adada",
+      "emails": [
+        "adadasaivenkat0109@gmail.com"
+      ],
+      "phones": [
+        "+916300575648"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "headline": "AI/ML Intern",
+      "years_experience": null,
+      "skills": [],
+      "experience": [
+        {
+          "company": "X-Wing Aerospace and Defence",
+          "title": "AI/ML Intern",
+          "program": null,
+          "start": null,
+          "end": null,
+          "summary": null
+        }
+      ],
+      "education": [],
+      "projects": [],
+      "links": {
+        "linkedin": null,
+        "github": null,
+        "portfolio": null,
+        "other": []
+      },
+      "provenance": [
+        {
+          "field": "full_name",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "emails",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "phones",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "headline",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "experience",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        }
+      ],
+      "overall_confidence": 0.5
+    },
+    {
+      "candidate_id": "d52b2fc3-d017-4dec-bba5-9199ef840bf8",
+      "full_name": "Priya Sharma",
+      "emails": [
+        "priya@gmail.com"
+      ],
+      "phones": [
+        "+919876543211"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "headline": "SDE I",
+      "years_experience": null,
+      "skills": [],
+      "experience": [
+        {
+          "company": "Amazon",
+          "title": "SDE I",
+          "program": null,
+          "start": null,
+          "end": null,
+          "summary": null
+        }
+      ],
+      "education": [],
+      "projects": [],
+      "links": {
+        "linkedin": null,
+        "github": null,
+        "portfolio": null,
+        "other": []
+      },
+      "provenance": [
+        {
+          "field": "full_name",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "emails",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "phones",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "headline",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "experience",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        }
+      ],
+      "overall_confidence": 0.5
+    },
+    {
+      "candidate_id": "b2a45faa-4461-4e8b-b0ae-07b6b23ff9ef",
+      "full_name": "Akash Verma",
+      "emails": [
+        "akash@gmail.com"
+      ],
+      "phones": [
+        "+919988112233"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "headline": "Software Engineer",
+      "years_experience": null,
+      "skills": [],
+      "experience": [
+        {
+          "company": "Google",
+          "title": "Software Engineer",
+          "program": null,
+          "start": null,
+          "end": null,
+          "summary": null
+        }
+      ],
+      "education": [],
+      "projects": [],
+      "links": {
+        "linkedin": null,
+        "github": null,
+        "portfolio": null,
+        "other": []
+      },
+      "provenance": [
+        {
+          "field": "full_name",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "emails",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "phones",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "headline",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        },
+        {
+          "field": "experience",
+          "source": "csv",
+          "method": "column_mapping",
+          "source_id": "candidates.csv"
+        }
+      ],
+      "overall_confidence": 0.5
+    }
+  ],
+  "validation": {
+    "canonical": [
+      {
+        "candidate": "18524cc8-08ca-4a00-ad58-9d56ef0ddb97",
+        "valid": true,
+        "errors": null,
+        "warnings": []
+      },
+      {
+        "candidate": "d52b2fc3-d017-4dec-bba5-9199ef840bf8",
+        "valid": true,
+        "errors": null,
+        "warnings": []
+      },
+      {
+        "candidate": "b2a45faa-4461-4e8b-b0ae-07b6b23ff9ef",
+        "valid": true,
+        "errors": null,
+        "warnings": []
+      }
+    ],
+    "projected": [
+      {
+        "candidate": "18524cc8-08ca-4a00-ad58-9d56ef0ddb97",
+        "valid": true,
+        "errors": null,
+        "warnings": []
+      },
+      {
+        "candidate": "d52b2fc3-d017-4dec-bba5-9199ef840bf8",
+        "valid": true,
+        "errors": null,
+        "warnings": []
+      },
+      {
+        "candidate": "b2a45faa-4461-4e8b-b0ae-07b6b23ff9ef",
+        "valid": true,
+        "errors": null,
+        "warnings": []
+      }
+    ]
+  },
+  "config_used": {
+    "fields": [
+      {
+        "path": "full_name",
+        "type": "string"
+      },
+      {
+        "path": "emails",
+        "type": "string[]"
+      },
+      {
+        "path": "phones",
+        "type": "string[]"
+      },
+      {
+        "path": "location",
+        "type": "object"
+      },
+      {
+        "path": "headline",
+        "type": "string"
+      },
+      {
+        "path": "years_experience",
+        "type": "number"
+      },
+      {
+        "path": "skills",
+        "type": "array"
+      },
+      {
+        "path": "experience",
+        "type": "array"
+      },
+      {
+        "path": "education",
+        "type": "array"
+      },
+      {
+        "path": "projects",
+        "type": "array"
+      },
+      {
+        "path": "links",
+        "type": "object"
+      }
+    ],
+    "include_confidence": true,
+    "include_provenance": true,
+    "on_missing": "null"
+  }
+}
